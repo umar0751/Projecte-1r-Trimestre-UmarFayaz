@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contacte</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <header>
+
+        <div class="logo">Tech<span>Zone</span></div>
+
+        <nav>
+            <a href="../index.html">Inici</a>
+            <a href="processadors.html">Processadors</a>
+            <a href="cistell.html">Cistell</a>
+            <a href="contacte.html">Contacte</a>
+        </nav>
+        
+    </header>
+
+    <div class="contingut">
+
+        <h1>Contacta amb nosaltres</h1>
+        <p class="subtitol">Si tens algun dubte, envia'ns un missatge.</p>
+
+    <form>
+
+    <fieldset>
+
+        <legend>Dades personals</legend>
+
+        <label for="nom">Nom i cognoms</label>
+        <input type="text" id="nom" name="nom">
+
+        <label for="correu">Correu electrònic</label>
+        <input type="email" id="correu" name="correu">
+
+        <label for="telefon">Telèfon (opcional)</label>
+        <input type="tel" id="telefon" name="telefon">
+
+    </fieldset>
+
+    <fieldset>
+
+        <legend>El teu missatge</legend>
+
+        <label for="motiu">Tipus de consulta</label>
+
+        <select id="motiu" name="motiu">
+            <option value="">Selecciona una opció</option>
+            <option value="producte">Productes</option>
+            <option value="comanda">Comandes</option>
+            <option value="altres">Altres</option>
+        </select>
+
+            <p><strong>Com vols rebre la resposta?</strong></p>
+
+        <input type="radio" id="correu-op" name="via" value="correu" checked>
+        <label for="correu-op">Correu electrònic</label>
+
+        <input type="radio" id="telefon-op" name="via" value="telefon">
+        <label for="telefon-op">Telèfon</label>
+
+        <label for="missatge">Missatge</label>
+        <textarea id="missatge" name="missatge" placeholder="Escriu el teu missatge..."></textarea>
+
+    </fieldset>
+
+        <div class="politica">
+            <input type="checkbox" id="politica" name="politica">
+            <label for="politica">Accepto la política de privacitat</label>
+        </div>
+
+        <button type="submit" class="boto">Enviar missatge</button>
+
+    </form>
+
+    </div>
+
+    <footer>
+        <p>© 2026 TechZone · Projecte de pràctiques</p>
+    </footer>
+
+</body>
+</html>

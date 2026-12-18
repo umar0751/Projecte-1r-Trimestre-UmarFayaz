@@ -1,0 +1,269 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f1f1;
+    color: #252525;
+    line-height: 1.5;
+}
+
+header {
+    background: #252525;
+    padding: 18px 30px;
+}
+
+.logo {
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.logo span {
+    color: #ff8c32;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 14px;
+    border-radius: 5px;
+}
+
+.contingut {
+    max-width: 1100px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+h1 {
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+h2 {
+    margin: 35px 0 20px;
+}
+
+.subtitol {
+    color: #777;
+    margin-bottom: 20px;
+}
+
+.hero {
+    background: #252525;
+    color: white;
+    padding: 55px 35px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+.hero p {
+    margin-bottom: 25px;
+}
+
+.etiqueta {
+    background: #ff8c32;
+    color: #252525;
+    padding: 6px 12px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.serveis {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.serveis p {
+    background: #fff0e3;
+    color: #b95b13;
+    padding: 10px 15px;
+    border-radius: 6px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.targeta {
+    background: white;
+    padding: 18px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    color: #252525;
+}
+
+.imatge {
+    height: 140px;
+    background: #ffe0c4;
+    color: #c65e0b;
+    border-radius: 7px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.targeta h3 {
+    margin: 5px 0 10px;
+}
+
+.marca {
+    color: #888;
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+.stock {
+    background: #d9f5df;
+    color: #26783a;
+    padding: 4px 10px;
+    border-radius: 5px;
+    font-size: 13px;
+    width: fit-content;
+}
+
+.preu {
+    color: #e66c18;
+    font-size: 22px;
+    font-weight: bold;
+    margin: 12px 0;
+}
+
+.boto {
+    display: inline-block;
+    background: #ff8c32;
+    color: #252525;
+    text-decoration: none;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    text-align: center;
+}
+
+.boto:hover {
+    background: #e87519;
+}
+
+.resum {
+    background: white;
+    padding: 22px;
+    margin-top: 30px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.total {
+    font-size: 28px;
+    color: #e66c18;
+    font-weight: bold;
+}
+
+form {
+    max-width: 650px;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+fieldset {
+    border: 1px solid #ddd;
+    padding: 18px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+}
+
+legend {
+    font-weight: bold;
+    padding: 0 8px;
+}
+
+label {
+    display: inline-block;
+    margin: 8px 0;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+textarea {
+    height: 110px;
+    resize: vertical;
+}
+
+.politica {
+    margin-bottom: 18px;
+}
+
+footer {
+    background: #252525;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
+
+@media (max-width: 600px) {
+
+    .hero {
+        padding: 35px 20px;
+    }
+
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    nav {
+        gap: 5px;
+    }
+
+    nav a {
+        padding: 7px;
+    }
+
+    .resum {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+}
